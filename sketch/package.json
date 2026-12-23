@@ -1,0 +1,27 @@
+{
+  "name": "plinth",
+  "version": "0.3.0",
+  "description": "A push/pull 3D modeler that runs in the browser",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/kernel.test.mjs && node test/build.test.mjs && node test/trial.mjs && node test/fuzz.mjs 500 && node test/fuzz2.mjs 100",
+    "test:browser": "npm run build && node test/site.mjs && node test/e2e.mjs && node test/e2e2.mjs && node test/files.mjs && node test/touch.mjs && node test/kmz.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "earcut": "^3.2.5",
+    "fflate": "^0.8.4",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1"
+  }
+}
