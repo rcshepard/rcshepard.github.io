@@ -1,0 +1,21 @@
+{
+  "name": "ce",
+  "version": "1.0.0",
+  "description": "",
+  "type":"module","main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/caprasimo": "^6.0.0",
+    "@fontsource/league-gothic": "^6.0.0",
+    "@fontsource/libre-franklin": "^6.0.0",
+    "@fontsource/unifrakturcook": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
